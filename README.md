@@ -4,7 +4,7 @@
 
 Specialist Technology Engineer at [Vale](https://www.vale.com/).
 
-Ph.D. student in the [Computer Science Graduate Program (PPGCC)](https://www3.decom.ufop.br/pos/) at the [Federal University of Ouro Preto (UFOP)](https://www.ufop.br/).
+Ph.D. student in the [Postgraduate Program in Computer Science (PPGCC)](https://www3.decom.ufop.br/pos/) at the [Federal University of Ouro Preto (UFOP)](https://www.ufop.br/).
 
 My professional and academic work focuses on integrating industrial automation, advanced process control, mathematical optimization, and artificial intelligence to improve the performance of mining and mineral processing operations. I am particularly interested in bridging the gap between computational methods and their implementation in real industrial systems.
 
