@@ -39,7 +39,7 @@ Investigation of computational intelligence, advanced control, and optimization 
 
 - [Google Scholar — publications search](https://scholar.google.com/scholar?q=%22Lucas+Andery+Reis%22)
 - [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/5750069246399654)
-
+- [LinkedIn](https://www.linkedin.com/in/lucasandery)
 <!-- Add verified Lattes, ORCID, Google Scholar profile, LinkedIn and GitHub links here. -->
 
 ## Contact
