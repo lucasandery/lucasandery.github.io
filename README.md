@@ -64,9 +64,7 @@ Selected undergraduate projects at UFOP:
 ## Academic profiles
 
 - [Google Scholar — publications search](https://scholar.google.com/scholar?q=%22Lucas+Andery+Reis%22)
-- [SBPO — author profile](https://proceedings.science/sbpo/sbpo-2024/authors/lucas-andery-reis?lang=en)
-- [ABM — author profile](https://abmproceedings.com.br/en/free-author/reis-lucas-andery-1)
-- [UFOP — Ph.D. students](https://www3.decom.ufop.br/pos/discentes/alunos/alunos-do-doutorado/)
+- [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/5750069246399654)
 
 <!-- Add verified Lattes, ORCID, Google Scholar profile, LinkedIn and GitHub links here. -->
 
