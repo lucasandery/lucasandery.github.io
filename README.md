@@ -45,7 +45,9 @@ Investigation of computational intelligence, advanced control, and optimization 
 ## Contact
 
 [Personal e-mail](mailto:lucasandery@gmail.com)
+
 [Professional e-mail](mailto:lucas.andery@vale.com)
+
 Ouro Preto, Minas Gerais, Brazil.
 
 
