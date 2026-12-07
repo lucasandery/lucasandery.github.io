@@ -35,7 +35,7 @@ Development of mathematical models and efficient optimization algorithms for sch
 
 Investigation of computational intelligence, advanced control, and optimization methods for mineral processing and industrial automation, with an emphasis on practical implementation and process performance.
 
-## Academic profiles
+## Profiles
 
 - [Google Scholar — publications search](https://scholar.google.com/scholar?q=%22Lucas+Andery+Reis%22)
 - [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/5750069246399654)
