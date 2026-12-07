@@ -1,5 +1,7 @@
 # Lucas Andery Reis
 
+<img src="Lucas-1.jpeg" width="200" alt="Lucas Andery Reis">
+
 Specialist Technology Engineer at [Vale](https://www.vale.com/).
 
 Ph.D. student in the [Computer Science Graduate Program (PPGCC)](https://www3.decom.ufop.br/pos/) at the [Federal University of Ouro Preto (UFOP)](https://www.ufop.br/).
